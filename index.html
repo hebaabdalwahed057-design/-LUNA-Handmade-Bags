@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNA Handmade</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <h2>LUNA</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+            <a href="#favorites">♡ Favorites</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#" onclick="openAuth('login'); return false;" id="loginNav">Login</a>
+            <a href="#" onclick="openAuth('signup'); return false;" id="signupNav">Create Account</a>
+            <a href="#" class="cart-icon" onclick="toggleCart(); return false;">🛒 Cart <span id="cartCount">0</span></a>
+        </nav>
+    </header>
+    <div id="cartPanel" class="cart-panel">
+    <span class="close-cart" onclick="toggleCart()">×</span>
+
+    <h2>Shopping Cart</h2>
+
+    <div id="cartItems">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <h3 id="cartTotal">Total: 0 EGP</h3>
+
+    <button onclick="checkout()">Proceed to Checkout</button>
+</div>
+
+    <section id="home">
+        <h1>Handmade With Love</h1>
+        <div class="hero">
+
+    <div class="hero-content">
+        <h1>LUNA Handmade</h1>
+
+        <h2>Discover Our Unique Handmade Bags</h2>
+
+        <p>
+            Beautiful handmade bags, carefully crafted with love
+            to add a special touch to your style.
+        </p>
+
+        <a href="#shop" class="hero-btn">Shop Now</a>
+    </div>
+
+    <div class="hero-photo">
+        <img src="images/bag-01.jpg" alt="LUNA Handmade Bag" onclick="openImage(this.src)">
+    </div>
+
+</div>
+    </section>
+
+    <section id="shop">
+        <h2>Our Collection</h2>
+        <p>Unique bags made with love and care.</p>
+        <div class="products">
+
+    <div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+        <img src="images/bag-01.jpg" alt="Burgundy Classic" class="product-image">
+        <h3>Burgundy Classic</h3>
+<p>A beautiful burgundy handmade crochet bag with a thick textured design and elegant handle. Perfect for everyday use.</p>
+<span class="price">450 EGP</span>
+<button class="order-btn" onclick="addToCart('Burgundy Classic', 450, 'images/bag-01.jpg')">Order Now</button>
+    </div>
+    <div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-02.jpg" alt="Handmade Bag">
+    <h3>Elegant Crochet</h3>
+<p>A beautiful handmade crochet bag, carefully crafted with love. Perfect for everyday outings.</p>
+<span class="price">500 EGP</span>
+<button class="order-btn" onclick="addToCart('Elegant Crochet', 500, 'images/bag-02.jpg')">Order Now</button>
+</div>
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-03.jpg" alt="Handmade Bag">
+    <h3>Chic Everyday Bag</h3>
+<p>A lovely handmade crochet bag with a unique design, perfect for adding a special touch to your everyday look.</p>
+<span class="price">550 EGP</span>
+<button class="order-btn" onclick="addToCart('Chic Everyday Bag', 550, 'images/bag-03.jpg')">Order Now</button>
+   </div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-04.jpg" alt="Handmade Bag">
+<h3>Sweet Charm Bag</h3>
+<p>A charming handmade crochet bag with a lovely texture, designed to make your everyday style more special.</p>
+<span class="price">480 EGP</span>
+<button class="order-btn" onclick="addToCart('Sweet Charm Bag', 480, 'images/bag-04.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-05.jpg" alt="Handmade Bag">
+    <h3>Blush Beauty</h3>
+<p>A delicate handmade crochet bag with a soft and feminine look, perfect for casual and elegant outfits.</p>
+<span class="price">520 EGP</span>
+<button class="order-btn" onclick="addToCart('Blush Beauty', 520, 'images/bag-05.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-06.jpg" alt="Handmade Bag">
+    <h3>Golden Touch</h3>
+<p>A stylish handmade crochet bag with a beautiful handcrafted finish, perfect for everyday elegance.</p>
+<span class="price">560 EGP</span>
+<button class="order-btn" onclick="addToCart('Golden Touch', 560, 'images/bag-06.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-07.jpg" alt="Handmade Bag">
+    <h3>Classic Bloom</h3>
+<p>A beautiful handmade crochet bag with a timeless design, adding a lovely touch to any outfit.</p>
+<span class="price">490 EGP</span>
+<button class="order-btn" onclick="addToCart('Classic Bloom', 490, 'images/bag-07.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-08.jpg" alt="Handmade Bag">
+    <h3>Cozy Chic</h3>
+<p>A cozy handmade crochet bag with a stylish look, carefully crafted to complement your daily outfits.</p>
+<span class="price">530 EGP</span>
+<button class="order-btn" onclick="addToCart('Cozy Chic', 530, 'images/bag-08.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-09.jpg" alt="Handmade Bag">
+<h3>Rosy Dream</h3>
+<p>A lovely handmade crochet bag with a charming design, perfect for adding a soft touch to your style.</p>
+<span class="price">510 EGP</span>
+<button class="order-btn" onclick="addToCart('Rosy Dream', 510, 'images/bag-09.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-10.jpg" alt="Handmade Bag">
+    <h3>Autumn Elegance</h3>
+<p>A beautifully handcrafted crochet bag with a warm and elegant style, perfect for everyday use.</p>
+<span class="price">570 EGP</span>
+<button class="order-btn" onclick="addToCart('Autumn Elegance', 570, 'images/bag-10.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-11.jpg" alt="Handmade Bag">
+    <h3>Boho Grace</h3>
+<p>A unique handmade crochet bag with a relaxed bohemian style, perfect for casual outings.</p>
+<span class="price">540 EGP</span>
+<button class="order-btn" onclick="addToCart('Boho Grace', 540, 'images/bag-11.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-12.jpg" alt="Handmade Bag">
+    <h3>Petal Charm</h3>
+<p>A lovely handcrafted crochet bag with a delicate design, made to add charm to your everyday look.</p>
+<span class="price">500 EGP</span>
+<button class="order-btn" onclick="addToCart('Petal Charm', 500, 'images/bag-12.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-13.jpg" alt="Handmade Bag">
+    <h3>Timeless Beauty</h3>
+<p>A stylish handmade crochet bag with a classic handcrafted look, perfect for any occasion.</p>
+<span class="price">580 EGP</span>
+<button class="order-btn" onclick="addToCart('Timeless Beauty', 580, 'images/bag-13.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-14.jpg" alt="Handmade Bag">
+    <h3>Lavender Love</h3>
+<p>A lovely handmade crochet bag with a graceful design, perfect for adding a touch of elegance to your look.</p>
+<span class="price">550 EGP</span>
+<button class="order-btn" onclick="addToCart('Lavender Love', 550, 'images/bag-14.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-15.jpg" alt="Handmade Bag">
+    <h3>Everyday Elegance</h3>
+<p>A practical handmade crochet bag with a beautiful design, perfect for carrying your daily essentials.</p>
+<span class="price">520 EGP</span>
+<button class="order-btn" onclick="addToCart('Everyday Elegance', 520, 'images/bag-15.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-16.jpg" alt="Handmade Bag">
+    <h3>Everyday Elegance</h3>
+<p>A practical handmade crochet bag with a beautiful design, perfect for carrying your daily essentials.</p>
+<span class="price">520 EGP</span>
+<button class="order-btn" onclick="addToCart('Soft Blossom', 490, 'images/bag-16.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-17.jpg" alt="Handmade Bag">
+    <h3>Royal Touch</h3>
+<p>An elegant handmade crochet bag with a distinctive design, carefully crafted for a stylish look.</p>
+<span class="price">600 EGP</span>
+<button class="order-btn" onclick="addToCart('Royal Touch', 600, 'images/bag-17.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-18.jpg" alt="Handmade Bag">
+    <h3>Charming Pearl</h3>
+<p>A beautiful handmade crochet bag with a delicate and charming finish, perfect for special outings.</p>
+<span class="price">620 EGP</span>
+<button class="order-btn" onclick="addToCart('Charming Pearl', 620, 'images/bag-18.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>WQ1
+    <img src="images/bag-19.jpg" alt="Handmade Bag">
+    <h3>Coastal Breeze</h3>
+<p>A stylish handmade crochet bag with a relaxed and beautiful design, perfect for everyday adventures.</p>
+<span class="price">570 EGP</span>
+<button class="order-btn" onclick="addToCart('Coastal Breeze', 570, 'images/bag-19.jpg')">Order Now</button>
+</div>
+
+<div class="product">
+        <button class="favorite-btn" type="button" onclick="toggleFavorite(this)">♡ Add to Favorites</button>
+    <img src="images/bag-20.jpg" alt="Handmade Bag">
+    <h3>Forever Handmade</h3>
+<p>A special handmade crochet bag, beautifully crafted with care and creativity.</p>
+<span class="price">650 EGP</span>
+<button class="order-btn" onclick="addToCart('Forever Handmade', 650, 'images/bag-20.jpg')">Order Now</button>
+</div>
+
+</div>
+    </section>
+    <section id="about">
+    <h2>About LUNA</h2>
+    <p>
+  At LUNA Handmade, we believe every bag tells a story. We create unique handmade crochet bags with love, care, and attention to every detail. Our mission is to offer beautiful and stylish bags that make every moment special.
+    </p>
+</section>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p> Have a question or want to order your favorite handmade bag? Contact us and we will be happy to help you!</p>
+    <p>Email: hello@lunahandmade.com</p>
+<p>Instagram: @luna.handmade</p>
+</section>
+
+<section id="favorites" class="extra-section">
+  <h2>My Favorites</h2><p>Your saved LUNA pieces.</p>
+  <div id="favoritesList" class="extra-list"><p>No favorites yet. Tap ♡ on a bag to save it.</p></div>
+</section>
+<section id="dashboard" class="extra-section">
+  <h2>My Dashboard</h2>
+  <div class="dashboard-grid">
+    <div class="dashboard-card"><h3>My Account</h3><p id="dashboardUser">Please log in to view your account.</p><button type="button" onclick="openAuth('login')" id="dashboardLogin">Login / Create Account</button><button type="button" onclick="logout()" id="logoutBtn" hidden>Logout</button></div>
+    <div class="dashboard-card"><h3>My Orders</h3><div id="myOrders"><p>No orders yet.</p></div></div>
+    <div class="dashboard-card"><h3>Saved Favorites</h3><p id="favoriteCount">0 saved bags</p><a href="#favorites">View Favorites</a></div>
+  </div>
+</section>
+<section id="reviews" class="extra-section">
+  <h2>Customer Reviews</h2>
+  <div id="reviewsList"><p>Be the first to leave a review.</p></div>
+  <form id="reviewForm" class="feature-form">
+    <h3>Share Your Experience</h3>
+    <input id="reviewName" placeholder="Your name" required>
+    <select id="reviewRating" required><option value="5">★★★★★ - Excellent</option><option value="4">★★★★ - Very Good</option><option value="3">★★★ - Good</option><option value="2">★★ - Fair</option><option value="1">★ - Poor</option></select>
+    <textarea id="reviewText" placeholder="Write your review..." required></textarea>
+    <button type="submit">Submit Review</button>
+  </form>
+</section>
+<section id="tracking" class="extra-section">
+  <h2>Track Your Order</h2><p>Enter the tracking number shown after checkout.</p>
+  <form id="trackingForm" class="feature-form"><input id="trackingNumber" placeholder="Order tracking number" required><button type="submit">Track Order</button></form>
+  <div id="trackingResult" aria-live="polite"></div>
+</section>
+<div id="authModal" class="auth-modal" aria-hidden="true">
+ <div class="auth-box"><button class="auth-close" onclick="closeAuth()" aria-label="Close">×</button>
+  <div class="auth-tabs"><button type="button" onclick="showAuthTab('login')">Login</button><button type="button" onclick="showAuthTab('signup')">Create New Account</button></div>
+  <form id="loginForm" class="feature-form"><h2>Welcome Back</h2><input id="loginEmail" type="email" placeholder="Email address" required><input id="loginPassword" type="password" placeholder="Password" required><button type="submit">Login</button></form>
+  <form id="signupForm" class="feature-form" hidden><h2>Create Your LUNA Account</h2><input id="signupName" placeholder="Full name" required><input id="signupEmail" type="email" placeholder="Email address" required><input id="signupPassword" type="password" minlength="6" placeholder="Password (at least 6 characters)" required><button type="submit">Create Account</button></form>
+ </div>
+</div>
+
+<footer class="footer">
+    <h2>LUNA Handmade</h2>
+    <p>Handmade bags, made with love.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#tracking">Track Order</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 LUNA Handmade. All Rights Reserved.
+    </p>
+</footer>
+<div id="imageModal" class="image-modal" onclick="closeImage()">
+    <span class="close-modal">&times;</span>
+    <img id="largeImage">
+</div>
+
+
+<script src="script.js" defer></script>
+</body>
+</html>
